@@ -19,34 +19,62 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
-
   </head>
   <body>
     <nav class="navbar">
       <div class="logo">T²-Shop</div>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="product.html">Shop</a></li>
+        <li><a href="product.html" class="active-menu">Shop</a></li>
         <li><a href="signup.html">Sign Up</a></li>
         <li><a href="login.html">Login</a></li>
       </ul>
-<div class="lightAndCart">
-      <button
-        id="theme-toggle"
-        class="toggle-btn"
-        aria-label="Toggle dark mode"
-      >
-        <p class="toggle-con-elem"><i class="fa-solid fa-moon"></i></p>
-      </button>
-<div id="cart-icon">
-<h3><i class="fas fa-shopping-cart"></i><span class="cart-count">1</span></h3>
-</div>
-
-</div>
+      <div class="lightAndCart">
+        <button
+          id="theme-toggle"
+          class="toggle-btn"
+          aria-label="Toggle dark mode"
+        >
+          <p class="toggle-con-elem"><i class="fa-solid fa-moon"></i></p>
+        </button>
+        <div id="cart-icon">
+          <h3>
+            <i class="fas fa-shopping-cart cartIconBag"></i
+            ><span class="cart-count">1</span>
+          </h3>
+        </div>
+      </div>
       <div class="menu-bar">
         <i class="fa-solid fa-bars barIcon"></i>
       </div>
     </nav>
+    <!-- cart section  -->
+
+    <div class="cart-container">
+<div class="cart-mainContents">
+      <h2 class="cart-top">Your cart</h2>
+      <div class="cart-contents">
+        <h3 class="cart-remove"><i class="fa-solid fa-times"></i></h3>
+        <!-- <div class="pro-details">
+          <img src="/bgbg.jpeg" alt="" />
+          <h2 class="title"></h2>
+          <p><span class="price"></span></p>
+        </div>
+        <div class="manage-pro">
+          <span><i class="fas fa-minus"></i></span>
+          <span class="item-amount">1</span>
+          <span><i class="fas fa-plus"></i></span>
+        </div> -->
+      </div>
+      <div class="pro-price-cart">
+        <span class="total-price">Total: </span>
+
+        <h3 class="checkout-btn">
+          <a href="checkout.html" class="btn-link">Checkout</a>
+        </h3>
+      </div>
+    </div>
+</div>
 
     <!-- //Product content of the page// -->
     <section class="shop-section">
@@ -63,22 +91,22 @@
     <!-- /*product search section */ -->
     <section class="search-products">
       <div class="search">
-        <input type="text" placeholder="Search products" class="queryToSearch"/>
+        <input
+          type="text"
+          placeholder="Search products"
+          class="queryToSearch"
+        />
         <button class="search-btn"><i class="fas fa-search"></i></button>
       </div>
     </section>
 
+    <!-- main pro container -->
     <section class="product-card">
       <h3>Our Product</h3>
-<!-- main pro container starts-->
-      <div class="pro-container">
-       
-<!-- main pro container ends-->
-      </div>
-
+      <div class="pro-container"></div>
     </section>
 
     <script src="/js/app.js"></script>
-<script src="/js/product.js"></script>
+    <script src="/js/product.js"></script>
   </body>
 </html>

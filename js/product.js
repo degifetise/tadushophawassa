@@ -37,7 +37,7 @@ products.forEach((product) => {
   productDiv.innerHTML = `
     <div class="pro-details">
             <img src="${product.image}" alt="" style="width: 250px; height: 250px;"/>
-            <h2 class="title">Title: ${product.title}</h2>
+            <h2 class="title">${product.title}</h2>
             <p> Price: <span class="price"> ${product.price}</span></p>
           </div>
           <div class="manage-pro">
@@ -47,9 +47,9 @@ products.forEach((product) => {
           </div>
 
           <button class="addToCart">
-<a href="cart.html">
-            <i class="fas fa-shopping-cart"></i>
-</a>
+
+            <i class="fas fa-shopping-cart addToCartIcon"></i>
+
           </button>
 `;
 
@@ -92,9 +92,6 @@ minBtn.forEach((btn, index) => {
   });
 });
 
-
-
-
 const searchQuery = document.querySelector(".queryToSearch");
 searchQuery.addEventListener("keyup", () => {
   const query = searchQuery.value.toLowerCase();
@@ -102,16 +99,23 @@ searchQuery.addEventListener("keyup", () => {
   const productCardAll = document.querySelectorAll(".single-pro");
   productCardAll.forEach((card) => {
     const titleOfCard = card.querySelector(".title").textContent.toLowerCase();
-if(titleOfCard.includes(query) && query !== "") {
-
-  card.classList.add("getCard");
-}
-else {
-  card.classList.remove("getCard");
-}
-
+    if (titleOfCard.includes(query) && query !== "") {
+      card.classList.add("getCard");
+    } else {
+      card.classList.remove("getCard");
+    }
   });
-
 });
 
-
+//cart bag out //
+const cartContainer = document.querySelector(".cart-container");
+const cartBagNav = document.querySelector(".cartIconBag");
+const removeCart = document.querySelector(".cart-remove");
+cartBagNav.addEventListener("click", () => {
+  if (cartContainer) {
+    cartContainer.classList.add("showCart");
+  }
+  removeCart.addEventListener("click", () => {
+    cartContainer.classList.remove("showCart");
+  });
+});

@@ -3,9 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Shop premium cosmetics at T²-Cosmo. Fast delivery, great prices, and trusted quality."
+    />
+    <meta
+      name="keywords"
+      content="cosmetics, skincare, makeup, beauty, shop online"
+    />
+    <meta name="author" content="T²-Cosmo" />
     <title>E-commerce Websites</title>
     <link rel="stylesheet" href="/css/navbar.css" />
     <link rel="stylesheet" href="/css/style.css" />
+<link rel="stylesheet" href="/css/produc">
     <!-- font or google font -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,6 +23,7 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
       rel="stylesheet"
     />
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon" />
 
     <link
       rel="stylesheet"
@@ -23,35 +34,45 @@
     <nav class="navbar">
       <div class="logo">T²-Cosmo</div>
       <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html" class="active-menu">Home</a></li>
         <li><a href="product.html">Shop</a></li>
         <li><a href="signup.html">Sign Up</a></li>
         <li><a href="login.html">Login</a></li>
       </ul>
- 
 
-    <button id="theme-toggle" class="toggle-btn" aria-label="Toggle dark mode">
-      <p class="toggle-con-elem"><i class="fa-solid fa-moon" ></i></p>
-    </button>
-<div class="menu-bar">
-<i class="fa-solid fa-bars barIcon"></i>
+      <button
+        id="theme-toggle"
+        class="toggle-btn"
+        aria-label="Toggle dark mode"
+      >
+        <p class="toggle-con-elem"><i class="fa-solid fa-moon"></i></p>
+      </button>
+      <div class="menu-bar">
+        <i class="fa-solid fa-bars barIcon"></i>
+      </div>
+    </nav>
+
+    <!-- //Main content of the page// -->
+
+    <section class="main-content">
+      <div class="welcome-section">
+        <h1>Welcome to Our Rehoboth</h1>
+        <p>
+          Discover a wide range of products at competitive prices with fast and
+          reliable delivery.
+        </p>
+        <a href="product.html" class="shop-btn">Shop now</a>
+      </div>
+    </section>
+
+    <section class="featured-pro">
+<h2 class="feature-pro-title">Our featured products</h2>
+      <div class="pro-container">
+
 </div>
-   </nav>
+    </section>
 
-<!-- //Main content of the page// -->
-
-<section class="main-content">
-<div class="welcome-section">
-<h1>Welcome to Our Rehoboth</h1>
-<p>Discover a wide range of products at competitive prices with fast and reliable delivery.</p>
-<a href="product.html" class="shop-btn">Shop now</a>
-</div>
-</section>
-
-
-
-
-
-<script src="/js/app.js"></script>
+    <script src="/js/app.js"></script>
+<script src="/js/product.js"></script>
   </body>
 </html>
