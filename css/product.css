@@ -55,6 +55,7 @@ text-align: center;
 background: var(--bg-color);
 }
 .shop-section .shop-hero {
+margin-top: 5rem;
 animation: fadeIn 3s ease-in-out;
 }
 .shop-section .shop-hero h1 {

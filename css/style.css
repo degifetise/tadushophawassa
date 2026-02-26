@@ -32,7 +32,8 @@ height: 100vh;
 background: url(/bg.webp) no-repeat center center/cover;
 }
 .main-content .welcome-section {
-max-width: 600px;
+max-width: 800px;
+width: 100%;
 margin: auto;
 align-items: center;
 color: var(--text-color);
