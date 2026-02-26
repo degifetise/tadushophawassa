@@ -1,0 +1,222 @@
+/* //product section starts/ */
+* {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+overflow: x-hidden;
+}
+
+:root { 
+--bg-color: #f0f0f0;
+ --text-color: #333333; 
+--navbar-bg: #fdfdfd; 
+--link-color: #b76e79; 
+--shadow-color: rgba(0,0,0,0.1);
+ }
+
+body.dark-mode { 
+--bg-color: #121212;
+ --text-color: #f5f5f5; 
+--navbar-bg: #2c1a2c;  
+--link-color: #f8c8dc; 
+ --shadow-color: rgba(255,255,255,0.1);
+ }
+.body {
+scroll-behavior: smooth;
+}
+
+.lightAndCart {
+display: flex;
+gap: 1.2rem;
+align-items: center;
+}
+.lightAndCart h3 {
+font-size: 1.5rem;
+color: var(--link-color);
+display: flex;
+gap: 1rem;
+}
+.lightAndCart h3 i {
+cursor: pointer;
+transition: .3s all ease-in-out;
+}
+.lightAndCart h3 i:hover {
+color: var(--text-color);
+}
+.lightAndCart h3 .cart-count {
+color: var(--text-color);
+font-size: 1.7rem;
+font-weight: bold;
+}
+
+.shop-section {
+padding: 4rem 2rem;
+text-align: center;
+background: var(--bg-color);
+}
+.shop-section .shop-hero {
+animation: fadeIn 3s ease-in-out;
+}
+.shop-section .shop-hero h1 {
+font-size: 2.5rem;
+color: var(--text-color);
+margin-bottom: 1.2rem;
+}
+.shop-hero p {
+font-size: 1.2rem;
+color: var(--link-color);
+margin-bottom: 1rem;
+
+
+}
+.search-products {
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 2rem;
+margin: 2.5rem 0;
+background: #333333;
+}
+.search-products .search {
+display: flex;
+background: var(--link-color);
+}
+.search-products input {
+padding: 1rem 2.5rem;
+border: none;
+outline: none;
+border-top-left-radius: 2.5rem;
+border-bottom-left-radius: 2.5rem;
+}
+.search-products .search-btn {
+padding: 1rem 1.5rem;
+background: var(--link-color);
+color: #fff;
+border: none;
+outline: none;
+border-top-right-radius: 2.5rem;
+border-bottom-right-radius: 2.5rem;
+transition: .3s all ease-in-out;
+}
+.search-products .search-btn:hover {
+background: var(--text-color);
+color: #fff;
+}
+.search-products .search-btn i {
+font-size: 1.2rem;
+color: #fff;
+font-weight: 900;
+cursor: pointer;
+transition: .3s all ease-in-out;
+}
+.search-products .search-btn i:hover {
+color: var(--bg-color);
+}
+/* //searh button style ends// */
+
+
+.product-card {
+padding: 2rem;
+background: var(--bg-color);
+box-shadow: var(--shadow-color) 0 2px 4px;
+}
+.product-card h3 {
+text-align: center;
+font-size: 2.5rem;
+margin-bottom: 2rem;
+color: var(--text-color);
+}
+.pro-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 2rem;
+background: #f4f4f4;
+border-radius: 12px;
+padding: 2rem;
+box-shadow: var(--shadow-color) 0 2px 4px;
+}
+.pro-container .single-pro {
+background: #fff;
+padding: 1rem;
+border-radius: 12px;
+box-shadow: var(--shadow-color) 0 2px 4px;
+text-align: center;
+transition: transform .3s ease-in-out;
+}
+.pro-container .single-pro:hover {
+transform: translateY(-5px);
+}
+.pro-details img {
+width: 100%;
+height: auto;
+border-radius: .4rem;
+}
+.pro-details .price {
+font-size: 1.2rem;
+margin: .5rem 0;
+color: var(--text-color);
+}
+.pro-details .price {
+color: var(--link-color);
+font-weight: bold;
+}
+.manage-pro {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 1rem;
+margin: 1rem 0;
+}
+.manage-pro span {
+cursor: pointer;
+font-size: 1.2rem;
+background: var(--link-color);
+padding: .3rem .8rem;
+border-radius: .2rem;
+color: #fff;
+}
+.addToCart {
+background: var(--link-color);
+color: #fff;
+border: none;
+padding: 0.6rem  1.2rem;
+border-radius: .2rem;
+cursor: pointer;
+transition: .3s ease-in-out;
+}
+.addToCart a {
+color: #fff;
+text-decoration: none;
+}
+.addToCart:hover {
+background: #6a4d5d;
+}
+
+@media (max-width: 768px) {
+.shop-section {
+padding: 2rem 1rem;
+}
+}
+@media (max-width: 480px) {
+.shop-hero h1 {
+font-size: 1.8rem;
+}
+.shop-hero p {
+font-size: 1rem;
+}
+
+.search-products input {
+padding: 1rem .5rem;
+}
+.pro-container {
+grid-template-columns: 1fr;
+}
+}
+
+
+.getCard { 
+border: 2px solid #ff4081;
+ /* pink border */ background-color: #fff0f6; 
+/* light pink background */
+ transition: 0.3s ease; 
+}

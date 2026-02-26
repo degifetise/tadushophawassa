@@ -1,0 +1,124 @@
+* {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+:root { 
+--bg-color: #f0f0f0;
+ --text-color: #333333; 
+--navbar-bg: #fdfdfd; 
+--link-color: #b76e79; 
+--link-hover: #2c1a2c;
+--shadow-color: rgba(0,0,0,0.1);
+ }
+
+body.dark-mode { 
+--bg-color: #121212;
+--link-hover: #f8c8dc;
+ --text-color: #f5f5f5; 
+--navbar-bg: #2c1a2c;  
+--link-color: #f8c8dc; 
+ --shadow-color: rgba(255,255,255,0.1);
+ }
+.body {
+scroll-behavior: smooth;
+background: var(--bg-color);
+}
+
+.navbar {
+background-color: var(--navbar-bg);
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 1rem 2rem;
+box-shadow: var(--shadow-color) 0px 2px 4px;
+width: 100%;
+position: relative;
+}
+.navbar .logo {
+font-size: 2.5rem;
+color: var(--link-color);
+}
+.navbar .nav-links {
+display: flex;
+gap: 2rem;
+list-style: none;
+}
+.nav-links a {
+text-decoration: none;
+font-size: 1.4rem;
+color: var(--link-color);
+font-weight: 600;
+transition: .3s all ease-in-out;
+}
+.nav-links a:hover {
+color: var(--link-hover);
+border-bottom: .7px solid var(--text-color);
+}
+.navbar .toggle-btn {
+font-size: 1.4rem;
+color: var(--link-color);
+border: none;
+outline: none;
+width: 40px;
+height: 40px;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 50%;
+cursor: pointer;
+}
+.navbar .toggle-btn i {
+pointer-events: none;
+padding: 18px;
+font-size: 1.4rem;
+}
+.menu-bar {
+font-size: 1.4rem;
+color: var(--link-color);
+font-weight: 700;
+cursor: pointer;
+display: none;
+}
+
+@media (max-width: 768px) {
+.navbar .logo {
+font-size: 2rem;
+}
+
+.navbar .nav-links {
+position: absolute;
+top: 60px;
+left: -100%;
+background: var(--bg-color);
+width: 100%;
+flex-direction: column;
+align-items: center;
+margin-top: 1.2rem;
+border-top: 1px solid var(--shadow-color);
+padding: 2rem 0;
+}
+.navbar .nav-links a {
+padding: 1rem;
+width: 100%;
+text-align: center;
+
+}
+.navbar .nav-links.active {
+left: 0;
+}
+
+.navbar .menu-bar {
+display: block;
+}
+
+
+}
+@media (max-width: 480px) {
+.navbar .logo {
+font-size: 2rem;
+}
+}
+
+
