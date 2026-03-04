@@ -1,3 +1,13 @@
+let cart = [];
+// Load cart from localStorage if it exists
+window.addEventListener("DOMContentLoaded", () => {
+  const savedCart = localStorage.getItem("cart");
+  if (savedCart) {
+    cart = JSON.parse(savedCart);
+    updateCartUI(); // refresh the cart display
+  }
+});
+
 const products = [
   {
     id: 1,
@@ -113,9 +123,65 @@ const cartBagNav = document.querySelector(".cartIconBag");
 const removeCart = document.querySelector(".cart-remove");
 cartBagNav.addEventListener("click", () => {
   if (cartContainer) {
-    cartContainer.classList.add("showCart");
+    cartContainer.classList.toggle("showCart");
   }
   removeCart.addEventListener("click", () => {
     cartContainer.classList.remove("showCart");
   });
 });
+
+const addToCatBtn = document.querySelectorAll(".addToCart");
+addToCatBtn.forEach((btn, index) => {
+  btn.addEventListener("click", () => {
+    const product = products[index];
+    const quantity = parseInt(itemAmount[index].textContent);
+
+    addToCart(product, quantity);
+  });
+});
+
+function addToCart(product, quantity) {
+  const existingItem = cart.find((item) => item.id === product.id);
+  if (existingItem) {
+    existingItem.quantity += quantity;
+  } else {
+    cart.push({ ...product, quantity });
+  }
+  localStorage.setItem("cart", JSON.stringify(cart));
+  updateCartUI();
+}
+
+function updateCartUI() {
+  const cartContents = document.querySelector(".cart-contents");
+  cartContents.innerHTML = "";
+  cart.forEach((item) => {
+    const cartItem = document.createElement("div");
+    cartItem.classList.add("pro-details");
+
+    cartItem.innerHTML = `
+ <img src="${item.image}" alt="${item.title}" style="width:80px;height:80px;"/>
+      <h2 class="title">${item.title}</h2>
+      <p>Price: $${(item.price * item.quantity).toFixed(2)}</p>
+      <p>Quantity: ${item.quantity}</p>
+
+<div class="manage-pro">
+            <span><i class="fas fa-minus"></i></span>
+            <span class="item-amount">1</span>
+            <span><i class="fas fa-plus"></i></span>
+          </div>
+
+ <button class="removeCartPro">Remove</button>
+`;
+
+    cartContents.appendChild(cartItem);
+  });
+  const totalPrice = cart.reduce(
+    (sum, item) => sum + item.price * item.quantity,
+    0,
+  );
+
+  document.querySelector(".total-price").textContent =
+    `Total: $${totalPrice.toFixed(2)}`;
+
+  document.querySelector(".cart-count").textContent = cart.length;
+}

@@ -40,7 +40,7 @@
         <div id="cart-icon">
           <h3>
             <i class="fas fa-shopping-cart cartIconBag"></i
-            ><span class="cart-count">1</span>
+            ><span class="cart-count"></span>
           </h3>
         </div>
       </div>
@@ -49,13 +49,12 @@
       </div>
     </nav>
     <!-- cart section  -->
-
     <div class="cart-container">
-<div class="cart-mainContents">
-      <h2 class="cart-top">Your cart</h2>
-      <div class="cart-contents">
+      <div class="cart-mainContents">
+        <h2 class="cart-top">Your cart</h2>
         <h3 class="cart-remove"><i class="fa-solid fa-times"></i></h3>
-        <!-- <div class="pro-details">
+        <div class="cart-contents">
+          <!-- <div class="pro-details">
           <img src="/bgbg.jpeg" alt="" />
           <h2 class="title"></h2>
           <p><span class="price"></span></p>
@@ -65,16 +64,19 @@
           <span class="item-amount">1</span>
           <span><i class="fas fa-plus"></i></span>
         </div> -->
-      </div>
-      <div class="pro-price-cart">
-        <span class="total-price">Total: </span>
+          <div class="cart-item-remove">
+            <span><i class="fas fa-times"></i>cartRemove</span>
+          </div>
+        </div>
+        <div class="pro-price-cart">
+          <span class="total-price">Total: </span>
 
-        <h3 class="checkout-btn">
-          <a href="checkout.html" class="btn-link">Checkout</a>
-        </h3>
+          <h3 class="checkout-btn">
+            <a href="checkout.html" class="btn-link">Checkout</a>
+          </h3>
+        </div>
       </div>
     </div>
-</div>
 
     <!-- //Product content of the page// -->
     <section class="shop-section">
@@ -95,8 +97,11 @@
           type="text"
           placeholder="Search products"
           class="queryToSearch"
+          name="searchPro"
         />
-        <button class="search-btn"><i class="fas fa-search"></i></button>
+        <button type="submit" class="search-btn">
+          <i class="fas fa-search"></i>search
+        </button>
       </div>
     </section>
 
